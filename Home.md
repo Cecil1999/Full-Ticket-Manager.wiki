@@ -19,6 +19,9 @@ Tech Stack is as follows:
 
 Everything above will also be deployable via Docker (Hopefully).
 
+**THIS PROJECT IS FOR A PRIVATE NETWORK, PLEASE KEEP THAT IN MIND.**
+
+
 The plan as of (November 18th/2025) is to provide a Perl Dancer API for 'Reports'. << More on that later.
 
 As the project progresses Wiki pages will be updated.
